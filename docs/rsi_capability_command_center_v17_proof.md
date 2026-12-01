@@ -125,11 +125,11 @@ The final system uses required-role quorum, specialist consensus, risk-gated pro
 ## Proof receipts
 
 - Repository: `MontrealAI/proof-gradient`
-- Commit SHA: `f12b0110f1e0915a1814acd192296dfd854a0348`
+- Commit SHA: `01a91587063d7e593531d26f9f2ab0adb6f513b4`
 - Workflow: `Autonomous RSI Capital-to-Capability Command Center v17 Proof`
-- Run URL: `https://github.com/MontrealAI/proof-gradient/actions/runs/46272180307`
+- Run URL: `https://github.com/MontrealAI/proof-gradient/actions/runs/46667085834`
 - Benchmark seed: `20260530`
-- Generated at: `2026-11-29T14:20:07Z`
+- Generated at: `2026-12-01T14:25:27Z`
 
 ## Boundary
 
