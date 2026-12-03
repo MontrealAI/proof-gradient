@@ -9,9 +9,9 @@ Adversarial large-scale agentic coordination for profitable market-capture portf
 ## Proof receipts
 
 - Repository: `MontrealAI/proof-gradient`
-- Commit SHA: `92f521d695923096189b3c950eb1d230dc8ef2fd`
-- GitHub Actions run: `https://github.com/MontrealAI/proof-gradient/actions/runs/46903543546`
-- Generated at: `2026-12-02T14:31:31Z`
+- Commit SHA: `f35b9aaf441c253a4538c3979dfcefa5c9d0d6cd`
+- GitHub Actions run: `https://github.com/MontrealAI/proof-gradient/actions/runs/47127553296`
+- Generated at: `2026-12-03T14:31:15Z`
 - Benchmark seed: `20260530`
 
 ## Why this matters

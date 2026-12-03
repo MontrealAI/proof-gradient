@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-02T14:31:31Z",
+  "generated_at_utc": "2026-12-03T14:31:15Z",
   "status": "PASSED_AUTONOMOUS_RSI_ADVERSARIAL_MULTI_AGENT_MARKET_COMMAND_CENTER_PROOF",
   "proved": true,
   "proof_type": "fully autonomous recursive self-improvement adversarial large-scale multi-agent market-command-center proof",
   "workflow": "adversarial large-scale agentic coordination for profitable market-capture portfolio selection, resource allocation, risk control, and compounding business strategy",
   "receipts": {
-    "generated_at_utc": "2026-12-02T14:31:31Z",
+    "generated_at_utc": "2026-12-03T14:31:15Z",
     "repository": "MontrealAI/proof-gradient",
-    "commit_sha": "92f521d695923096189b3c950eb1d230dc8ef2fd",
+    "commit_sha": "f35b9aaf441c253a4538c3979dfcefa5c9d0d6cd",
     "ref_name": "main",
     "workflow": "Autonomous RSI Adversarial Multi-Agent Market Command Center Proof",
-    "run_id": "46903543546",
-    "run_number": "185",
+    "run_id": "47127553296",
+    "run_number": "186",
     "run_attempt": "1",
-    "run_url": "https://github.com/MontrealAI/proof-gradient/actions/runs/46903543546",
+    "run_url": "https://github.com/MontrealAI/proof-gradient/actions/runs/47127553296",
     "benchmark_seed": 20260530
   },
   "agent_system": {
