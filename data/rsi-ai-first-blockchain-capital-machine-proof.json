@@ -642,7 +642,7 @@
     "candidate_protocol_strategies_per_case": 21,
     "frontier_correct_rate": 0.94482421875,
     "github_repository": "MontrealAI/proof-gradient",
-    "github_sha": "52d528e59772bd9a7085e7a9b6739faf81bb7590",
+    "github_sha": "08c4a6b4a12f70ed8b644a45edb10a70647129ff",
     "holdout_value_capture": 0.9990703123366625,
     "locked_holdout_cases": 2048,
     "proof_name": "Autonomous RSI AI-First Blockchain Capital Machine Proof",
@@ -650,7 +650,7 @@
     "regimes": 18,
     "risk_breach_rate": 0.0,
     "rsi_release_cycles": 14,
-    "run_timestamp_utc": "2026-12-08T16:44:18Z",
+    "run_timestamp_utc": "2026-12-09T00:53:07Z",
     "seed": 2026053108,
     "slug": "rsi-ai-first-blockchain-capital-machine-proof",
     "specialist_roles": 8192,
@@ -706,7 +706,7 @@
     "required_human_review": false,
     "required_negative_controls_fail": true
   },
-  "protocol_fingerprint": "245902ecc723d75dfeec3829ff919463ff2fa14bec9515be7a20ffba7b1c693a",
+  "protocol_fingerprint": "bdbebec3978dbea3599fa7a9aa4ee8c47449893030adbd0d2c52c23739d32508",
   "public_safety_note": "This is a deterministic benchmark proof, not live protocol revenue, token advice, investment advice, a claim of achieved superintelligence, or a claim of Kardashev Type II civilization.",
   "regimes": [
     "agent-native payment settlement",
