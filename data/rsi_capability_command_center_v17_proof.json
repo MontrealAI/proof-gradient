@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T14:26:36Z",
+  "generated_at_utc": "2026-12-16T14:20:06Z",
   "status": "PASSED_AUTONOMOUS_RSI_CAPITAL_TO_CAPABILITY_COMMAND_CENTER_V17_PROOF",
   "proved": true,
   "proof_type": "adversarial capital-to-capability command center proof with recursive self-improvement and large-scale specialist-agent coordination",
@@ -191,10 +191,10 @@
   },
   "proof_receipts": {
     "repository": "MontrealAI/proof-gradient",
-    "commit_sha": "2dae8fcddbebe2f880a1aee2671ecc2aeb3f8f07",
+    "commit_sha": "5d25a2f92b880465f3808b5db7f3e295a7641bd6",
     "workflow": "Autonomous RSI Capital-to-Capability Command Center v17 Proof",
-    "run_id": "49308618470",
-    "run_url": "https://github.com/MontrealAI/proof-gradient/actions/runs/49308618470",
+    "run_id": "49818040762",
+    "run_url": "https://github.com/MontrealAI/proof-gradient/actions/runs/49818040762",
     "ref": "main"
   },
   "train_count": 640,
