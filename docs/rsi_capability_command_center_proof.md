@@ -176,10 +176,10 @@ training failures → adversarial coordination lessons → candidate capital-to-
 - **proof version:** `v16.0`
 - **workflow:** `Autonomous RSI Adversarial Capability Command Center Proof`
 - **repository:** `MontrealAI/proof-gradient`
-- **commit sha:** `7e710e777496cfe2788a6b29b2f634f457549f3f`
-- **run id:** `37637191802`
-- **run url:** `https://github.com/MontrealAI/proof-gradient/actions/runs/37637191802`
-- **generated at utc:** `2026-10-07T14:30:23Z`
+- **commit sha:** `436a3a87b85c0b639e5ee7e780d28663aee4420d`
+- **run id:** `50636693120`
+- **run url:** `https://github.com/MontrealAI/proof-gradient/actions/runs/50636693120`
+- **generated at utc:** `2026-12-20T14:21:02Z`
 - **benchmark seed:** `20260530`
 
 ## Boundary
