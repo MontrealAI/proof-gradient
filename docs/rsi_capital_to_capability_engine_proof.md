@@ -91,11 +91,11 @@ training failures → coordination lessons → candidate capital-to-capability p
 
 ## Proof receipts
 
-- Commit SHA: `b85f35e1f912ff7cbd029177a0c67fc57843dea6`
-- GitHub Actions run: `https://github.com/MontrealAI/proof-gradient/actions/runs/51080294389`
+- Commit SHA: `e35503cc6b0f9cef3c97d26abd09c7cefcc762a4`
+- GitHub Actions run: `https://github.com/MontrealAI/proof-gradient/actions/runs/51354395956`
 - Benchmark seed: `20260530`
 - Source SHA-256: `74aad60eaa0da7b1d98a89499b2efd5b43957daa054efdc32a095e75c9dc37a5`
-- Generated at UTC: `2026-12-22T14:19:19Z`
+- Generated at UTC: `2026-12-23T14:21:15Z`
 
 ## Pre-registered proof gates
 
