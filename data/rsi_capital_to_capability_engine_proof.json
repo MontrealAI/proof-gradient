@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T14:18:51Z",
+  "generated_at_utc": "2027-01-02T14:23:38Z",
   "status": "PASSED_AUTONOMOUS_RSI_CAPITAL_TO_CAPABILITY_ENGINE_PROOF",
   "proved": true,
   "proof_type": "fully autonomous recursive self-improvement capital-to-capability engine benchmark",
@@ -1020,9 +1020,9 @@
   "decision_cycle_reduction_vs_single_agent_percent": 99.5,
   "benchmark_implied_value_captured_over_single_agent_usd": 94755510849.57,
   "receipts": {
-    "generated_at_utc": "2027-01-01T14:18:51Z",
-    "commit_sha": "ee3329772cf187bb9c3b61d0daeace9d1e1778b0",
-    "run_url": "https://github.com/MontrealAI/proof-gradient/actions/runs/53150743402",
+    "generated_at_utc": "2027-01-02T14:23:38Z",
+    "commit_sha": "1826ead094045f52b6c1e5b2a1bb4455bbe714a3",
+    "run_url": "https://github.com/MontrealAI/proof-gradient/actions/runs/53309453348",
     "repository": "MontrealAI/proof-gradient",
     "workflow": "Autonomous RSI Capital-to-Capability Engine Proof",
     "seed": 20260530,
